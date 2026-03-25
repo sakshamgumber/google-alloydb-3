@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pgvector
+google-cloud-alloydb-connector
+google-cloud-aiplatform
+python-dotenv
+pydantic
